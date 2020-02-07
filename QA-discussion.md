@@ -26,8 +26,19 @@ Sylabs Question
 ----------------
 
 - Shall we pursue Sylabs Enterprise? if so who pays for it? Can we get a demo on features?
+
+
+**Sylabs: If you are interested in a commercial enterprise license then you can contact us via the sylabs.io contact form here: https://sylabs.io/contact-us/ regarding demo / questions.**
+
 - Can we merge two containers together if they are SIF images. If so how can it be done? 
+
+**Sylabs: This is not really possible in a manner that makes logical sense. Each built SIF container image holds a root filesystem which is an OS userspace. You could dump out the first rootfs into a directory, then dump the second on top of it but this is equivalent to copying an OS install from your laptop over your desktop’s hard drive - it may have very odd behavior.**
+
 - What configurable options can be provided on build-system in free edition of Sylabs Cloud?
+
+**Sylabs: We don’t have any configuration options at present on the free public cloud. The best way to approach any needs would be for you to let us know what you need, so we could consider it.**
+
 - Is it possible to have a GitHub action to trigger singularity remote build? If so do you have an example?
 
+**Sylabs: Integration with GitHub web hooks is in development.**
 
